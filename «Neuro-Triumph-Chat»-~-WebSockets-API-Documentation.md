@@ -3,6 +3,20 @@
 ws://188.187.188.37:8001/api/v1/bind
 ```
 
+# ⚓ Constants
+
+### 🕒 chat_messaging_delay
+> Delay before sending a message
+```
+5000 ms
+```
+
+### 🙋 required_number_of_messages_to_make_a_choice
+> Some mandatory number of messages needed to be able to make a choice.
+```
+10
+```
+
 # 📥 Incoming Events
 
 ### 📨 «Interlocutor Found»
