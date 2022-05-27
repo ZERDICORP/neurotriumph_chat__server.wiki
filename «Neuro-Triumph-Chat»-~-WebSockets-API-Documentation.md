@@ -15,7 +15,7 @@ ws://188.187.188.37:8001/api/v1/bind
 ```
 
 ### 🙋 required_number_of_messages_to_make_a_choice
-> Some mandatory number of messages needed to be able to make a choice.
+> Some mandatory number of messages required to be able to make a choice (all messages from both interlocutors are counted).
 ```
 10
 ```
