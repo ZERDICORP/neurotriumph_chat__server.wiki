@@ -29,7 +29,7 @@ var socket = new WebSocket("ws://188.187.188.37:8001/api/v1/bind");
 ```
 
 ### Step #2 ~ «Event listening»
-> After successfully connecting to the server, you should start listening for all events coming from the server, and the first event should be: INTERLOCUTOR_FOUND
+> After successfully connecting to the server, you should start listening for all events coming from the server, and the first event should be: **INTERLOCUTOR_FOUND**
 ```js
 socket.onmessage = (event) => {
   event = JSON.parse(event.data);
@@ -42,7 +42,7 @@ socket.onmessage = (event) => {
   }
 };
 ```
-> But, in case there is no one on the server to talk to, you will receive an event: NO_ONE_TO_TALK  
+> But, in case there is no one on the server to talk to, you will receive an event: **NO_ONE_TO_TALK**  
 > P.S. Before receiving this event, N seconds must pass, this is necessary so that the client session has been on the server for some time, so that when another user connects, they can find each other.
 ```js
 case "NO_ONE_TO_TALK":
@@ -86,7 +86,7 @@ const makeChoice = (choice) => {
   }));
 };
 ```
-> After you have made your choice, expect to receive one of the following events from the server: YOU_ARE_RIGHT or YOU_ARE_WRONG
+> After you have made your choice, expect to receive one of the following events from the server: **YOU_ARE_RIGHT** or **YOU_ARE_WRONG**
 ```js
 case "YOU_ARE_RIGHT":
   console.log("You are right!");
