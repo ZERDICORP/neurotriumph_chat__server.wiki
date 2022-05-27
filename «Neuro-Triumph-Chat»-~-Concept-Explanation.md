@@ -131,7 +131,7 @@ We've seen a simple client implementation above, but it's important to note a fe
 > Btw, In JavaScript this is easily done with `setTimeOut(...)` (no need for any local variables, just run the code after N seconds).
 
 ### Remark #4 ~ «IDK Choice»
-> In addition to choosing "this is a machine" or "this is a human", the subject can say "I don't know who I'm talking to", so we also have an **IDK** event ("I don't know").  
+> In addition to choosing "this is a machine" or "this is a human", the subject can say "I don't know who I'm talking to", so we also have an **IDK** choice ("I don't know").  
 > 
 > But, if the user does not know who he is talking to, then he is interested in knowing the correct answer, so the **YOU_ARE_RIGHT** or **YOU_ARE_WRONG** events are no longer suitable.  
 >
