@@ -6,7 +6,7 @@ One of them is the **subject**, the second is either a human or a machine (this 
 
 Further, both interlocutors begin a correspondence, and after a certain number of messages, the subject is given the right to make a choice:   
 
-#### Does he think that he spoke with a **machine**, or with a real **human**?
+_Who is talking to you: **machine** or **human**?_
 
 The **subject** has 3 choices:
 
