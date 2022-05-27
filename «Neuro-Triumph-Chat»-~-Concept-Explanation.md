@@ -100,7 +100,7 @@ case "YOU_ARE_WRONG":
 ### Step #5 ~ «Again»
 > Once the choice has been made, you will be disconnected from the server, so if the user wants to have another testing session, a new websocket session must be created.
 
-# Remarks
+# 📄 Remarks
 We've seen a simple client implementation above, but it's important to note a few details..
 
 ### Remark #1 ~ «Two users in one chat room»
