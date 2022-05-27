@@ -126,6 +126,6 @@ We've seen a simple client implementation above, but it's important to note a fe
 > You can calculate how long the user needs to wait before sending an answer using simple logic:  
 > 1. We receive the **CHAT_MESSAGE** event from the interlocutor.
 > 2. Update the local time variable.
-> 3. After the Nth amount of time, we notify the user that he can send a response.
+> 3. After the Nth amount of time, we notify the user that he can send an answer.
 >
 > Btw, In JavaScript this is easily done with `setTimeOut(...)` (no need for any local variables, just run the code after N seconds).
