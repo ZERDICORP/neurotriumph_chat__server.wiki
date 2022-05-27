@@ -98,6 +98,5 @@ ws://188.187.188.37:8001/api/v1/bind
   "choice": <"ITS_A_HUMAN" or
              "ITS_A_MACHINE" or
              "IDK" (I Don't Know)>
-  }
 }
 ```
