@@ -9,7 +9,7 @@ ws://188.187.188.37:8001/api/v1/bind
 # ⚓ Constants
 
 ### 🕒 chat_messaging_delay
-> Delay before sending a message
+> Delay before sending a message.
 ```
 5000 ms
 ```
