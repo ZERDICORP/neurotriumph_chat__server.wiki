@@ -1,3 +1,6 @@
+> Please take a look at this page below before reading the documentation to better understand what you are dealing with:  
+> [«Neuro Triumph Chat» ~ Concept Explanation](https://github.com/ZERDICORP/neurotriumph_chat__server/wiki/%C2%ABNeuro-Triumph-Chat%C2%BB-~-Concept-Explanation)
+
 # 🔗 Binding Root
 ```
 ws://188.187.188.37:8001/api/v1/bind
