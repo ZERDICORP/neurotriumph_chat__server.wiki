@@ -121,7 +121,7 @@ We've seen a simple client implementation above, but it's important to note a fe
 ### Remark #3 ~ «Delay before sending messages»
 > Yes, before answering the interlocutor, or writing the first message, you need to wait a certain amount of time (for how long - read the [API documentation](https://github.com/ZERDICORP/neurotriumph_chat__server/wiki/%C2%ABNeuro-Triumph-Chat%C2%BB-~-WebSockets-API-Documentation)).  
 >
-> This delay is necessary, because without it, the maishna will give an instantaneous response that is easily noticed by the subject.  
+> This delay is necessary because without it, the machine will give an instantaneous response that is easily noticed by the subject.  
 >
 > You can calculate how long the user needs to wait before submitting a response using simple logic:  
 > 1. We receive the CHAT_MESSAGE event from the interlocutor.
