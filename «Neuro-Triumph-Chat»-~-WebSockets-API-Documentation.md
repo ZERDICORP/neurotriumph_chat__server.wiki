@@ -27,7 +27,6 @@ ws://188.187.188.37:8001/api/v1/bind
 ```
 {
   "type": "INTERLOCUTOR_FOUND",
-  "timeLabel": <long>,
   "ableToWrite": <boolean>
 }
 ```
