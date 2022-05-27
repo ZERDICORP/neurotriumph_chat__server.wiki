@@ -1,11 +1,11 @@
-# Binding Root
+# 🔗 Binding Root
 ```
 ws://188.187.188.37:8001/api/v1/bind
 ```
 
-# :inbox_tray: Incoming Events
+# 📥 Incoming Events
 
-### «Interlocutor Found» Event
+### 📨 «Interlocutor Found»
 > When connecting a client websocket to the server, you should expect this event, it literally means that the interlocutor is found.
 ```
 {
@@ -15,7 +15,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «No One To Talk» Event
+### 📨 «No One To Talk»
 > Also, after connecting the client's websocket to the server, this event will mean that the interlocutor is not found at the moment.
 ```
 {
@@ -23,7 +23,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «Chat Message» Event
+### 📨 «Chat Message»
 > This event can be received after receiving the «INTERLOCUTOR_FOUND» event, when one of the interlocutors sends a message.
 ```
 {
@@ -32,7 +32,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «You Are Right» Event
+### 📨 «You Are Right»
 > This event will be received if the user has made a right choice.  
 > The user will then be removed from the chat.
 ```
@@ -41,7 +41,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «You Are Wrong» Event
+### 📨 «You Are Wrong»
 > This event will be received if the user has made a wrong choice.  
 > The user will then be removed from the chat.
 ```
@@ -50,7 +50,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «It Was A Human» Event
+### 📨 «It Was A Human»
 > This event will be received if the user found it difficult to answer, and his interlocutor was a human.  
 > The user will then be removed from the chat.
 ```
@@ -59,7 +59,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «It Was A Machine» Event
+### 📨 «It Was A Machine»
 > This event will be received if the user found it difficult to answer, and his interlocutor was a machine.  
 > The user will then be removed from the chat.
 ```
@@ -68,7 +68,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «Disconnect» Event
+### 📨 «Disconnect»
 > This event will be received if the user's interlocutor left the chat, or made a choice.  
 > Obviously, after receiving this event, the user will be removed from the chat.
 ```
@@ -81,9 +81,9 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-# :outbox_tray: Outgoing Events
+# 📤 Outgoing Events
 
-### «Chat Message» Event
+### 📨 «Chat Message»
 > This event contains the user's message.
 ```
 {
@@ -92,7 +92,7 @@ ws://188.187.188.37:8001/api/v1/bind
 }
 ```
 
-### «Make A Choice» Event
+### 📨 «Make A Choice»
 > An event should be sent if the user has decided to make a choice.
 ```
 {
