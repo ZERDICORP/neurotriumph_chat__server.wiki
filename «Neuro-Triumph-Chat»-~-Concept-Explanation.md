@@ -117,3 +117,15 @@ We've seen a simple client implementation above, but it's important to note a fe
 > If our interlocutor is a user, this means that after the N-th number of messages, he, like us, can make a choice.  
 >
 > In this case, we will receive a **DISCONNECT** event with the reason - **INTERLOCUTOR_MAKE_A_CHOICE**, if the user simply interrupted the websocket session, the reason will be - **INTERLOCUTOR_DISCONNECTED**.
+
+### Remark #3 ~ «Delay before sending messages»
+> Yes, before answering the interlocutor, or writing the first message, you need to wait a certain amount of time (for how long - read the [API documentation](https://github.com/ZERDICORP/neurotriumph_chat__server/wiki/%C2%ABNeuro-Triumph-Chat%C2%BB-~-WebSockets-API-Documentation)).  
+>
+> This delay is necessary, because without it, the maishna will give an instantaneous response that is easily noticed by the subject.  
+>
+> You can calculate how long the user needs to wait before submitting a response using simple logic:  
+> 1. We receive the CHAT_MESSAGE event from the interlocutor.
+> 2. Update the local time variable.
+> 3. After the Nth amount of time, we notify the user that he can send a response.
+>
+> Btw, In JavaScript this is easily done with setTimeOut (no need for any local variables, just run the code after N seconds).
