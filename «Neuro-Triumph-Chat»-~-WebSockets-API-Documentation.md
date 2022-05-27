@@ -74,10 +74,8 @@ ws://188.187.188.37:8001/api/v1/bind
 ```
 {
   "type": "DISCONNECT",
-  "reason": <reason> {
-    INTERLOCUTOR_DISCONNECTED,
-    INTERLOCUTOR_MAKE_A_CHOICE
-  }
+  "reason": <"INTERLOCUTOR_DISCONNECTED" or
+             "INTERLOCUTOR_MAKE_A_CHOICE">
 }
 ```
 
@@ -97,10 +95,9 @@ ws://188.187.188.37:8001/api/v1/bind
 ```
 {
   "type": "MAKE_A_CHOICE",
-  "choice": <choice> {
-    ITS_A_HUMAN,
-    ITS_A_MACHINE,
-    IDK (I Don't Know)
+  "choice": <"ITS_A_HUMAN" or
+             "ITS_A_MACHINE" or
+             "IDK" (I Don't Know)>
   }
 }
 ```
