@@ -14,7 +14,7 @@ The **subject** has 3 choices:
 2. I think I spoke to a human.
 3. I don't know who I was talking to.
 
-# 🛠️ Usage
+# 💁 Explanation
 
 The implementation of the project is based on **WebSockets**, as this is a fairly convenient technology for implementing constant two-way client-server communication.  
 
