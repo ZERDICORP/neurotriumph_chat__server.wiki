@@ -22,13 +22,13 @@ Next, the full life cycle of a client session will be described step by step.
 
 ***P.S. All examples when will be written in JavaScript.***
 
-### Step #1 ~ «Binding a client websocket»
+### Step #1 ~ «Binding»
 > Create a new websocket, passing as a parameter a reference to the server endpoint.
 ```js
 var socket = new WebSocket("ws://188.187.188.37:8001/api/v1/bind");
 ```
 
-### Step #2 ~ «Waiting for an event»
+### Step #2 ~ «Event listening»
 > After successfully connecting to the server, you should start listening for all events coming from the server, and the first event should be: INTERLOCUTOR_FOUND
 ```js
 socket.onmessage = (event) => {
