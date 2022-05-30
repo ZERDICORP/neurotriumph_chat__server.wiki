@@ -46,10 +46,16 @@ socket.onmessage = (event) => {
 > But, in case there is no one on the server to talk to, you will receive an event: **NO_ONE_TO_TALK**  
 > P.S. Before receiving this event, N seconds must pass, this is necessary so that the client session has been on the server for some time, so that when another user connects, they can find each other.
 ```js
-case "NO_ONE_TO_TALK":
-  console.log("No One To Talk :(");
-  console.log("Try later..");
-  break;
+socket.onmessage = (event) => {
+  ...
+  switch (event["type"]) {
+    ...
+    case "NO_ONE_TO_TALK":
+      console.log("No One To Talk :(");
+      console.log("Try later..");
+      break;  
+  }
+};
 ```
 
 ### Step #3 ~ «Chatting»
