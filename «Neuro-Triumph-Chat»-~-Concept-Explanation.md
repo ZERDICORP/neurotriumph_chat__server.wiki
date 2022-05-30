@@ -28,7 +28,6 @@ Next, the full life cycle of a client session will be described step by step.
 ```js
 var socket = new WebSocket("<binding root>");
 ```
-> P.S. 
 
 ### Step #2 ~ «Event listening»
 > After successfully connecting to the server, you should start listening for all events coming from the server, and the first event should be: **INTERLOCUTOR_FOUND**
