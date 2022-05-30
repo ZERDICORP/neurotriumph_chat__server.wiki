@@ -23,7 +23,7 @@ Next, the full life cycle of a client session will be described step by step.
 ***P.S. All examples when will be written in JavaScript.***
 
 ### Step #1 ~ «Binding»
-> To start exchanging messages with the server, you need to associate the client web socket with the server one.  
+> To start exchanging messages with the server, you need to bind the client web socket to the server one.    
 > In JavaScript it does this like this:
 ```js
 var socket = new WebSocket("ws://188.187.188.37:8001/api/v1/bind");
