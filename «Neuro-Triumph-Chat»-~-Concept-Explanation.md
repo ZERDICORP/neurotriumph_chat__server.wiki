@@ -91,6 +91,7 @@ socket.onmessage = (event) => {
 ### Step #4 ~ «Choice»
 > If the user, as the subject, decides that he knows who his interlocutor is, he can make a choice.  
 > Below is the function:
+> P.S. You can see in the [API documentation](https://github.com/ZERDICORP/neurotriumph_chat__server/wiki/%C2%ABNeuro-Triumph-Chat%C2%BB-~-WebSockets-API-Documentation) what kind of **"choice"** field should be.
 ```js
 const makeChoice = (choice) => {
   socket.send(JSON.stringify({
