@@ -77,9 +77,15 @@ const sendMessage = (message) => {
 ```
 > Before sending a message, you do not need to save it locally, as it will still be received by you from the server (that is, each message is sent to both the recipient and the sender). To receive messages, let's add a branch to our switch-case:
 ```js
-case "CHAT_MESSAGE":
-  console.log("Message: " + event["message"]);
-  break;
+socket.onmessage = (event) => {
+  ...
+  switch (event["type"]) {
+    ...
+    case "CHAT_MESSAGE":
+      console.log("Message: " + event["message"]);
+      break;
+  }
+};
 ```
 
 ### Step #4 ~ «Choice»
@@ -95,13 +101,19 @@ const makeChoice = (choice) => {
 ```
 > After you have made your choice, expect to receive one of the following events from the server: **YOU_ARE_RIGHT** or **YOU_ARE_WRONG**
 ```js
-case "YOU_ARE_RIGHT":
-  console.log("You are right!");
-  break;
+socket.onmessage = (event) => {
+  ...
+  switch (event["type"]) {
+    ...
+    case "YOU_ARE_RIGHT":
+      console.log("You are right!");
+      break;
       
-case "YOU_ARE_WRONG":
-  console.log("You are wrong :(");
-  break;
+    case "YOU_ARE_WRONG":
+      console.log("You are wrong :(");
+      break;
+  }
+};
 ```
 
 ### Step #5 ~ «Again»
